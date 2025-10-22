@@ -21,6 +21,8 @@ public class Main {
         int speed = 70;
         if (speed > 60) {
             System.out.println("Если скорость " + speed + " км/ч, придется заплатить штраф.");
+        } else if (speed == 60) {
+            System.out.println("Если скорость " + speed + " км/ч, вы на границе допустимого, будьте осторожны.");
         } else {
             System.out.println("Если скорость " + speed + " км/ч, можно ездить спокойно.");
         }
@@ -47,7 +49,7 @@ public class Main {
         System.out.println("Задача 6");
         int totalCapacity = 102;
         int seatedCapacity = 60;
-        int currentPassengers = 70; // Измени это значение, чтобы проверить разные сценарии
+        int currentPassengers = 70;
 
         if (currentPassengers < seatedCapacity) {
             System.out.println("В вагоне есть сидячие места.");
